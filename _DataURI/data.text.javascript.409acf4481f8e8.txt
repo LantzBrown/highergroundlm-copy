@@ -1,0 +1,1 @@
+var script = document.createElement("script");script.setAttribute("nowprocket", "");script.setAttribute("nitro-exclude", "");script.src = "https://reporting.landscapeseo.com/scripts/dynamic_optimization.js";script.dataset.uuid = "7046890a-1b4e-44d8-b089-0ca1245fc7b3";script.id = "sa-dynamic-optimization-loader";document.head.appendChild(script);

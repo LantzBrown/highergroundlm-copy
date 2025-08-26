@@ -1,0 +1,13 @@
+
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 4) {gformInitChosenFields('#input_4_17','No results matched');if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }jQuery('#input_4_5').mask('(999) 999-9999').bind('keypress', function(e){if(e.which == 13){jQuery(this).blur();} } );				gform.utils.addAsyncFilter('gform/submission/pre_submission', async (data) => {
+				    const input = document.createElement('input');
+				    input.type = 'hidden';
+				    input.name = 'gf_zero_spam_key';
+				    input.value = 'XZ263Q7jYkdnsiHso4zQoK0o004oenJrOJvjKWVPUnxsDkYrSrhAGS3NdWXgVrXI';
+				    input.setAttribute('autocomplete', 'new-password');
+				    data.form.appendChild(input);
+				
+				    return data;
+				});} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){gformInitChosenFields('#input_4_17','No results matched');} ) } );

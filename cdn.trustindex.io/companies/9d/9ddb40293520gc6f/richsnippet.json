@@ -1,0 +1,416 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "@id": "https://www.trustindex.io/reviews/highergroundlm.com",
+  "name": "Higher Ground Lawn Care &amp;amp; Landscape Lighting",
+  "logo": "https://cdn.trustindex.io/companies/9d/9ddb40293520gc6f/avatar.jpg",
+  "url": "http://highergroundlm.com",
+  "description": "Higher Ground Lawn Care &amp;amp; Landscape Lighting is trusted by over 120 happy customers, earning a 4.9-star rating! Explore real reviews and share your own experience.",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://cdn.trustindex.io/companies/9d/9ddb40293520gc6f/screenshot.jpg",
+    "width": 500,
+    "height": 348
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Park Cities, 3225 Southwestern Blvd",
+    "addressLocality": "Dallas",
+    "postalCode": "75225",
+    "addressCountry": "US"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "worstRating": 1,
+    "bestRating": 5,
+    "ratingValue": 4.9,
+    "ratingCount": 120
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "datePublished": "2025-07-10T14:40:04+00:00",
+      "reviewBody": "Great service these guys are the best at what they do. JP is a wonderful guy easy to talk with and always makes he does the best job I can’t imagine anyone else I would hire",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Sammy Roberts" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2025-04-27T20:25:10+00:00",
+      "reviewBody": "I&amp;#039;ve been using Higher Ground for several years now and has never disappointed with the service and advice. On a personal level, JP learned I lost a family member and reached out in a really nice way. Thank you guys, you&amp;#039;re absolutely genuine.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Kenneth Zacharias" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2025-04-27T03:22:37+00:00",
+      "reviewBody": "These before and after pictures are roughly one year apart. If this doesn’t speak volumes I don’t know what will. JP and his crews expertise are unmatched. I thought there was no saving this lawn when I first bought this property, but I did some extensive research and ultimately decided on Higher Ground to help me out. His annual plan from scheduling post emergents, pre emergents, fertilizer, top dressing and more is what every homeowner needs if they prioritize a clean lawn. However, his advice in regards to watering and mowing must be taken seriously to achieve the best results. But good news is they stick a to do list on your door after each visit which makes it easy to do. I recommend JP and Higher Ground to anyone and everyone and I can’t wait to continue to see results.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Dustin Brennan" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2025-03-28T15:36:07+00:00",
+      "reviewBody": "Higher Ground installed lighting for my daughter’s wedding reception at our home. From the moment I called them to the last string of lights being removed, JP and his crew were incredible. Communicative, polite, professional, friendly — they were a delight to work with. And then there was the lighting design — simply magical. They transformed our yard into a twinkling, sparkling wonderland. It was everything we could have ever wanted, and more. All of my neighbors have contacted me to ask if it would be possible to make it a permanent installation. I recommend Higher Ground without reservation, and will certainly use them again.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Dale Walter" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2024-12-12T15:17:44+00:00",
+      "reviewBody": "We had great experience with Higher Ground. Our lawn&amp;#039;s quality improved so much after Higher Ground&amp;#039;s treatment started and looks very good. We very much appreciate Higher Ground&amp;#039;s efforts to use organic materials. JP and his team members are professional, friendly and doing a wonderful job.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "B J" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2024-12-02T21:27:33+00:00",
+      "reviewBody": "",
+      "inLanguage": "-",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Susan Vick" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2024-11-16T10:53:18+00:00",
+      "reviewBody": "Being a new homeowner and taking the step to have sod laid made me a bit nervous about its care. Through a recommendation from a friend, I was directed to Higher Ground. Choosing Higher Ground for my Lawncare needs was the best decision I ever made. Taking it step-by-step I was given a personal introduction into my personalized maintenance and care. The even more personal touch was meeting with the Owner, JP and having an opportunity to ask all my questions. You could immediately tell, LAWNCARE AND PROPER MAINTENANCE ISSSS HIS PASSION! I was so appreciative and he put my mind at ease and gave me recommendations and resources. Great expertise and experience! Soooo, to all those on the fence, pleaseeee pull the trigger on securing Higher Grounds service! Your lawn will forever thank you! I give them 2 thumbs up 👍🏾👍🏾 and definitely 5 stars ⭐️⭐️⭐️⭐️⭐️.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Kelly Evans" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2024-10-04T21:48:12+00:00",
+      "reviewBody": "I have had the pleasure of contracting with Higher Ground over the last two years. They have been the best partners and my lawn looked excellent in the last two years. Thank you for being excellent partners.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Gene Thomas" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2024-06-15T19:50:48+00:00",
+      "reviewBody": "Great company! Total turn around of my lawn, it looks better than ever!",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Ryan Phillips" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2024-04-25T17:15:33+00:00",
+      "reviewBody": "I greatly appreciate JP&amp;#039;s prompt and excellent customer service. Knowing the high quality of organic products Higher Ground uses provides peace of mind for my family.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Jeannette Grisales" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2024-04-12T20:52:39+00:00",
+      "reviewBody": "",
+      "inLanguage": "-",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "braedon bowman" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2024-04-08T23:10:25+00:00",
+      "reviewBody": "I had the pleasure of meeting one of your knowledgeable employees, and somehow made lawn care seem kinda cool and now want to get something done to my property.  His name was sonny and applaud his efforts in persistence.  Great brand representation!  Thank you guys and hope to work with you soon!",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "dajua sanders" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2024-03-14T16:48:25+00:00",
+      "reviewBody": "After looking for lawn care companies that could help us with weeds that took over our lawn, I found Higher Ground Lawn Care &amp;amp; Landscape Lighting through their high reviews. I spoke to JP to learn of the options we had moving forward and got to meet him in person the first time him and Sonny, our lawn care specialist, arrived. JP is very knowledgeable and gave me tips and suggestions towards proper maintenance of our property.  Fast forward a couple treatments and working with Sonny, have seen improvements after applications of their pre/post emergent, fertilizer, and recommendations towards care for our lawn. Sonny is very knowledgeable, can identify the various types of weeds and which applications are needed to control their growth. He was also kind towards our property as if it were his own and made sure to clean and lock up after he was finished every time.  This company lives up to their reputation, do excellent work, and I hope to update my Google review as I continue working with the team at Higher Ground Lawn Care and see more improvements on our lawn.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "George E" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2023-12-27T19:20:02+00:00",
+      "reviewBody": "JP and his team do excellent work. They are caring and provide a homestyle customer experience with every visit. The details they leave after each treatment is informative and helpful. My yard had its best year yet and my trees produced fruit for the first time in three years.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Emily King" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2023-12-21T01:08:23+00:00",
+      "reviewBody": "I could not be more grateful that I found Higher Ground!! As an interior designer and holiday decorator, I will never use anyone else. I hired them for a client’s home for Christmas to do the outdoor lights and decor installation as well as the indoor garland and Christmas tree, and it was absolutely stunning. My client joked that she wanted astronauts to see her lights from space, and I was blown away that HG DELIVERED!!! The work was impeccable, and they were so easy to work with. I appreciated JP’s expertise and ability to work through and execute specific design details with me. The process on my end was seamless, which allowed me to focus on other aspects of the project. The guys periodically stopped by to make sure everything was working correctly, and when the weather caused a few minor issues, they were there almost immediately.  Aside from their talent and efficiency, it was huge a blessing to work with such genuine people. They were communicative, caring, kind, and considerate… JP especially. I can’t imagine anyone I’d rather work with than JP. Even when I had some personal issues causing delays, JP was not only patient and understanding, but he also checked in on me and offered support. It was a true testament to his character and the wonderful people at HG. I am so grateful to have found a team of positive, admirable people of integrity who also produce amazing design work. Between JP’s character, faith, eye, and talent, I would trust him with any of my future projects. Thank you, Higher Ground, for bringing light to my clients and myself this Christmas! ♥️",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Liza Yates" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2023-12-14T01:04:30+00:00",
+      "reviewBody": "10/10 I have used Higher Ground many years for Holiday lighting &amp;amp; would highly recommend to anyone! Caring, professional, informative service including return visit to  make sure everything is on track! I haven’t used for other services like tree lighting; but would definitely consider!",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "gmc" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2023-11-20T20:23:38+00:00",
+      "reviewBody": "Here at LaTour Tree we work with a plethora of different companies. I can confidently say that every time I work with Higher Ground, or refer them to my clients, the feedback is raving. They are honest, quick to respond, and put a lot of care and dedication into their work. I am thankful for the relationship I have with Higher Ground and look forward to many more years of working together.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Jacob Menken" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2023-10-13T16:07:26+00:00",
+      "reviewBody": "Higher Ground has installed my outdoor Christmas lights for multiple years and they do exemplary work and are very dedicated to achieving the best result possible.  They are simply the very best!!  If there is an issue with the timers or the lights themselves as this type of lighting seems to be prone to needing a lot of hands on care, the owner himself is here really fast without question to fix any issueExceptional service all the way through removing the lights after the holidays.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Lynda Zimmerman" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2023-06-27T09:12:25+00:00",
+      "reviewBody": "I&amp;#039;ve had TruGreen care for my lawn previously and on many occasions my friends and myself have watched the tech sit in their truck, write the service ticket to put on the door and drive away without doing the service! Higher Ground has consistent service and the techs are friendly.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "Quantum Miracles" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 3.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    },
+    {
+      "@type": "Review",
+      "datePublished": "2023-06-18T00:35:29+00:00",
+      "reviewBody": "Highly recommend! They know their stuff. Good communication and great results.",
+      "inLanguage": "en",
+      "url": "https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJOwswENWFToYRd7PtyitaGE0",
+      "author": { "@type": "Person", "name": "David Jones" },
+      "reviewRating": {
+        "@type": "Rating",
+        "worstRating": 1,
+        "bestRating": 5,
+        "ratingValue": 5.0
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Trustindex",
+        "sameAs": "https://trustindex.io"
+      }
+    }
+  ],
+  "brand": {
+    "@type": "Brand",
+    "@id": "http://highergroundlm.com",
+    "name": "Higher Ground Lawn Care &amp;amp; Landscape Lighting"
+  }
+}

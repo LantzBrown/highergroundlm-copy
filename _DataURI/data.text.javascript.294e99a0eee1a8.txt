@@ -1,0 +1,12 @@
+jQuery(document).on('click', '.gform_button', function(event) {
+    let btn = this;
+    let rocketOnClick = btn.getAttribute("data-rocket-onclick");
+
+    if (rocketOnClick) {
+        event.preventDefault();
+
+        btn.setAttribute("onclick", rocketOnClick);
+
+        new Function(rocketOnClick).call(btn);
+    }
+});
